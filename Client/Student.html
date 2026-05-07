@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <title>Students</title>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#">APTECH</a>
+
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapsibleNavId">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="collapsibleNavId">
+                <ul class="navbar-nav me-auto mt-2 mt-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="Users.html">Users</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Student.html">Students</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Student Form -->
+    <div class="container mt-4">
+
+        <form id="studentForm">
+
+            <h3>
+                <center class="bg-success text-light p-2">
+                    STUDENT FORM
+                </center>
+            </h3>
+
+            <div class="row">
+
+                <!-- First Name -->
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">First Name</label>
+
+                    <input type="text" class="form-control" id="first_name" placeholder="Enter first name" />
+                </div>
+
+                <!-- Last Name -->
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Last Name</label>
+
+                    <input type="text" class="form-control" id="last_name" placeholder="Enter last name" />
+                </div>
+
+                <!-- DOB -->
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Date of Birth</label>
+
+                    <input type="date" class="form-control" id="dob" />
+                </div>
+
+                <!-- Enrollment Date -->
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Enrollment Date</label>
+
+                    <input type="date" class="form-control" id="enrollment" />
+                </div>
+
+                <!-- Email -->
+                <div class="col-md-12 mb-3">
+                    <label class="form-label">Email</label>
+
+                    <input type="email" class="form-control" id="email" placeholder="abc@mail.com" />
+                </div>
+
+                <!-- Button -->
+                <div class="col-md-12 mb-3">
+                    <button type="submit" class="btn btn-primary">
+                        Save Student
+                    </button>
+                </div>
+
+            </div>
+
+        </form>
+    </div>
+
+    <!-- Student Table -->
+    <div class="container mt-4">
+
+        <h3>
+            <center class="bg-success text-light p-2">
+                STUDENT LIST
+            </center>
+        </h3>
+
+        <table class="table table-bordered table-striped">
+
+            <thead class="table-dark">
+                <tr>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>DOB</th>
+                    <th>Enrollment</th>
+                    <th>Email</th>
+                    <th width="150">Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTable"></tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Student JS -->
+    <script src="Students.js"></script>
+
+</body>
+
+</html>
